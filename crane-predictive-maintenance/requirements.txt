@@ -1,0 +1,5 @@
+streamlit~=1.45.1
+pandas~=2.2
+numpy~=2.2
+altair~=5.5
+bcrypt~=4.3

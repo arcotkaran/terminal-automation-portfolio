@@ -1,0 +1,39 @@
+{
+  "backup_root": "backups",
+  "keep_snapshots": 30,
+  "max_shrink_percent": 50,
+  "scp_command": ["C:/Windows/System32/OpenSSH/scp.exe"],
+  "scp_timeout_seconds": 300,
+  "jobs": [
+    {
+      "name": "crane-control-settings",
+      "type": "folder",
+      "source": "//crane-control-01.example/apps/crane-control/live-settings",
+      "must_contain": ["limits.json"]
+    },
+    {
+      "name": "power-monitor-files",
+      "type": "files",
+      "source": "//power-monitor-01.example/shared/exports",
+      "files": ["meters.json", "alerts.xml"]
+    },
+    {
+      "name": "job-planner-rules",
+      "type": "folder",
+      "source": "//job-planner-01.example/planning/rules"
+    },
+    {
+      "name": "fleet-monitor-views",
+      "type": "folder",
+      "source": "//fleet-monitor-01.example/monitor/views"
+    },
+    {
+      "name": "event-collector-profiles",
+      "type": "scp",
+      "host": "event-collector-01.example",
+      "user": "config-backup",
+      "key_file": "~/.ssh/config_backup_ed25519",
+      "source": "/srv/event-collector/profiles"
+    }
+  ]
+}

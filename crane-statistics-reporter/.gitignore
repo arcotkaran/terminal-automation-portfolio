@@ -1,0 +1,12 @@
+# Generated demo data and reports
+demo/
+*.log
+*.zip
+*.xlsx
+*.pdf
+*.db
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/

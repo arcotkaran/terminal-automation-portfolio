@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Real or generated data must never be committed
+*.db
+*.duckdb
+*.sqlite
+*.log
+*.zip
+*.gz
+*.xlsx
+*.pdf
+.env
+secrets.toml

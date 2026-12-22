@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Everything below is generated: synthetic logs, datasets, run logs, reports
+/data/
+/raw_logs/
+/run_logs/
+/feedback/
+/kpi_report*.html

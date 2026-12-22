@@ -1,0 +1,25 @@
+counter,label,raw_unit,unit,divide_by,decimals
+hoist_run_time,Hoist running time,s,h,3600,1
+trolley_run_time,Trolley running time,s,h,3600,1
+travel_run_time,Crane travel running time,s,h,3600,1
+standby_time,Standby time,s,h,3600,1
+fault_time,Time in fault,s,h,3600,1
+floodlight_time,Floodlights on,s,h,3600,1
+lifts_total,Lifts,count,count,1,0
+lifts_light,Lifts - light load,count,count,1,0
+lifts_medium,Lifts - medium load,count,count,1,0
+lifts_heavy,Lifts - heavy load,count,count,1,0
+boxes_20ft,20 ft boxes moved,count,count,1,0
+boxes_40ft,40 ft boxes moved,count,count,1,0
+lock_cycles,Spreader lock cycles,count,count,1,0
+spreader_resizes,Spreader length changes,count,count,1,0
+hoist_brake_cycles,Hoist brake cycles,count,count,1,0
+trolley_brake_cycles,Trolley brake cycles,count,count,1,0
+travel_brake_cycles,Travel brake cycles,count,count,1,0
+emergency_stops,Emergency stops,count,count,1,0
+power_ons,Power-on count,count,count,1,0
+hoist_distance,Hoist distance,m,km,1000,1
+trolley_distance,Trolley distance,m,km,1000,1
+travel_distance,Crane travel distance,m,km,1000,1
+load_moved,Total load moved,kg,t,1000,0
+energy_used,Energy used,Wh,kWh,1000,0

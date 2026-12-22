@@ -1,0 +1,29 @@
+task_id,entity_type,category,component,action_required,kind,service_interval_days,tag_name,service_limit,unit,duration_hours
+hoist_gearbox_oil,crane,Hoist,Gearbox,Replace hoist gearbox oil,service,600,Hoist Hours,2000,h,6
+hoist_gearbox_look,crane,Hoist,Gearbox,Look for oil leaks around the hoist gearbox,inspection,45,,,,0.5
+hoist_rope_grease,crane,Hoist,Wire rope,Grease the hoist rope,service,,Hoist Hours,500,h,3
+hoist_rope_wear,crane,Hoist,Wire rope,Inspect the hoist rope for wear,inspection,60,Hoist Hours,300,h,2
+hoist_brake_pads,crane,Hoist,Brake,Change hoist brake pads,service,,Hoist Hours,1800,h,5
+hoist_brake_gap,crane,Hoist,Brake,Measure the hoist brake gap,inspection,120,Hoist Hours,600,h,1
+trolley_wheel_grease,crane,Trolley,Wheels,Grease trolley wheel bearings,service,180,Trolley Hours,600,h,2
+trolley_wheel_wear,crane,Trolley,Wheels,Inspect trolley wheels for wear,inspection,180,,,,1.5
+trolley_drive_oil,crane,Trolley,Drive,Replace trolley drive oil,service,,Trolley Hours,1500,h,4
+gantry_wheel_grease,crane,Gantry,Wheels,Grease gantry wheel bearings,service,180,Gantry Hours,500,h,3
+gantry_wheel_wear,crane,Gantry,Wheels,Inspect gantry wheels for wear,inspection,365,,,,3
+gantry_drive_oil,crane,Gantry,Drive,Replace gantry drive oil,service,,Gantry Hours,1400,h,6
+gantry_buffer_look,crane,Gantry,End stops,Inspect end stops and buffers,inspection,180,,,,1
+electrical_fan_filter,crane,Electrical,Cooling,Change electrical room air filters,service,90,Crane Hours,1500,h,1
+electrical_terminals,crane,Electrical,Cabinets,Inspect cabinet terminals for heat marks,inspection,365,,,,4
+electrical_estop,crane,Electrical,Safety,Test the emergency stop buttons,inspection,30,,,,1
+electrical_lights,crane,Electrical,Lighting,Replace worn floodlights,service,,Crane Hours,4000,h,3
+structure_bolts,crane,Structure,Main frame,Inspect main frame bolts,inspection,300,,,,5
+structure_paint,crane,Structure,Main frame,Repair paint and corrosion damage,service,730,,,,16
+spreader_lock_grease,spreader,Twistlocks,Lock pins,Grease the twistlocks,service,60,Twistlock Cycles,15000,cycles,1
+spreader_lock_change,spreader,Twistlocks,Lock pins,Replace the twistlock set,service,,Twistlock Cycles,80000,cycles,4
+spreader_lock_crack,spreader,Twistlocks,Lock pins,Inspect twistlocks for cracks,inspection,180,Twistlock Cycles,40000,cycles,3
+spreader_beam_grease,spreader,Telescopic beams,Slide pads,Grease the beam slide pads,service,90,,,,1.5
+spreader_beam_pads,spreader,Telescopic beams,Slide pads,Measure slide pad thickness,inspection,180,,,,1
+spreader_oil_change,spreader,Hydraulics,Power pack,Replace the hydraulic oil,service,365,Crane Hours,4500,h,3
+spreader_hose_look,spreader,Hydraulics,Hoses,Inspect hydraulic hoses for leaks,inspection,30,,,,0.5
+spreader_plug_clean,spreader,Electrical,Connector,Clean the connector plug,service,90,,,,0.5
+spreader_sensor_test,spreader,Electrical,Sensors,Test the landing sensors,inspection,60,,,,1

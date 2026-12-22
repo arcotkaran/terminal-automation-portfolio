@@ -1,0 +1,248 @@
+{
+ "blocked_moves": {
+  "columns": {
+   "blocking_unit_no": "b2fb825b52a6372c",
+   "crane_id": "ee52f4f2ff6acdf4",
+   "event_ts": "0a83534710ac15a0",
+   "move_id": "d5e8607f1e4afa7a",
+   "unit_no": "bb71219903b5f56f"
+  },
+  "rows": 102
+ },
+ "car_slots": {
+  "columns": {
+   "car_id": "0403e13b49863a1c",
+   "cell_id": "388e750989712a1e",
+   "placed_ts": "8ada26fbcebc4994",
+   "sequence": "2b40e8107534144e",
+   "track_id": "928caef730337661",
+   "track_mm": "d77d9c608f4b6110",
+   "train_visit_id": "5476e38fba2bbfba",
+   "well_id": "cfe757624971e14b"
+  },
+  "rows": 126
+ },
+ "crane_modes": {
+  "columns": {
+   "available": "4167e0a344871878",
+   "crane_class": "eb2447b7e4ff3507",
+   "crane_id": "9ada4777498fe503",
+   "event_ts": "1bd04eacaa707afc",
+   "mode": "431cfc260fe56bb2"
+  },
+  "rows": 1152
+ },
+ "crane_phases": {
+  "columns": {
+   "crane_class": "c32348a0ffab24f9",
+   "crane_id": "984d03474ac1b6f4",
+   "event_ts": "ec1d19bdaf577c2c",
+   "job_id": "0e000bc2966990de",
+   "phase": "67890d41e971731f"
+  },
+  "rows": 3142
+ },
+ "event_sources": {
+  "columns": {
+   "event_id": "e018c8ea04d1ecef",
+   "message_id": "4624ef110bdfa722"
+  },
+  "rows": 8187
+ },
+ "integrity_issues": {
+  "columns": {
+   "category": "04cd7e3ccaed5482",
+   "detail": "b290f531600aec31",
+   "issue_id": "a66533a97f1b9887",
+   "move_id": "14e5dbd07ff85321",
+   "source_message_id": "4e838548c81067ea",
+   "unit_no": "e278f9e6820629e5"
+  },
+  "rows": 23
+ },
+ "job_steps": {
+  "columns": {
+   "job_id": "d8e42f39a9d8fb79",
+   "location": "b7049ad76358da3f",
+   "step_id": "b088a784fc97ce2a",
+   "step_type": "6831669540507403",
+   "unit_no": "3c7cd84ee3838082"
+  },
+  "rows": 1282
+ },
+ "jobs": {
+  "columns": {
+   "crane_class": "cfc69b1e806e11f8",
+   "crane_id": "e7b9085836dbcaf0",
+   "is_restow": "4b7f404bc229b85e",
+   "issued_ts": "8ef0aa044810c4f8",
+   "job_id": "fa0c4c9519fd8678",
+   "step_count": "584257e295bcd8a7"
+  },
+  "rows": 641
+ },
+ "message_sources": {
+  "columns": {
+   "archive_member": "650e16e742c682a0",
+   "entry_number": "b496802e00a2d7bd",
+   "file_sha256": "47d38170941a47d6",
+   "log_ts": "b7013cd675eb41dd",
+   "message_id": "d5b2af14ef0ad97e",
+   "observation_id": "02721d341b718303",
+   "source_file": "7df9eb4c141292a2"
+  },
+  "rows": 11357
+ },
+ "move_events": {
+  "columns": {
+   "action": "97544f45a5049fae",
+   "crane_id": "a86b15eeb450f95a",
+   "event_id": "690880a1811a3d19",
+   "event_ts": "0f8877159848d0b0",
+   "job_id": "d8e8c787b82fb4f2",
+   "link_basis": "15aff4bbcd007ee2",
+   "location": "f3c17777aee2169b",
+   "message_type": "29eaa6a74e8fade1",
+   "move_id": "bbf1b5549c3979c3",
+   "phase": "c03d8aa07c74078f",
+   "source_message_id": "24f8035188d83937",
+   "status": "89e77660f713fa9f",
+   "unit_no": "381430945f59a569"
+  },
+  "rows": 5708
+ },
+ "move_jobs": {
+  "columns": {
+   "first_seen": "96c1acd8f4226f0a",
+   "job_id": "e35221977f1161b3",
+   "last_seen": "e9935e5b8686670c",
+   "move_id": "486b81344709e06a"
+  },
+  "rows": 641
+ },
+ "move_link_basis": {
+  "columns": {},
+  "rows": 0
+ },
+ "move_quality": {
+  "columns": {
+   "assignment_count": "2a6cd1a8485a3cd3",
+   "has_full_timing": "6b5a457ef384e6c5",
+   "issue_count": "74be476bab0904d6",
+   "job_count": "2a6cd1a8485a3cd3",
+   "move_id": "964bb5947af053c4"
+  },
+  "rows": 658
+ },
+ "moves": {
+  "columns": {
+   "assigned_to_lifted_seconds": "bd49527ad0015ba7",
+   "assigned_ts": "5a4a45523aa7f30f",
+   "cancelled_ts": "d433fc650b9214f3",
+   "completed_ts": "8c534ceceebe0846",
+   "crane_class": "c9ef27638f792538",
+   "crane_id": "d22046b4645ec0d9",
+   "flow": "80ed8933c96b36b6",
+   "job_id": "de5fe56b0e9774fd",
+   "landed_to_completed_seconds": "305103b3a326bb42",
+   "landed_ts": "2d9fd5c8615f154b",
+   "lifted_to_landed_seconds": "eb4c6f50007dc8a6",
+   "lifted_ts": "3a18487af2da382f",
+   "log_ts": "6990e9b77b766ee0",
+   "move_id": "964bb5947af053c4",
+   "move_type": "ff8b75929e5fb42c",
+   "order_id": "93147dab95a560e0",
+   "request_to_assigned_seconds": "5d06cd7cef6853c1",
+   "request_to_completed_seconds": "aa53fa4d3bd34781",
+   "requested_ts": "80136adffb505ece",
+   "size_class": "fad4668a15932083",
+   "source_file": "e994d0cba160b529",
+   "source_location": "5f7d5978a4734792",
+   "status": "5630a60fdf1b6cdf",
+   "target_location": "a1f0df907ccc3c72",
+   "teu": "0ab7e60726dee1a7",
+   "train_direction": "44597de6d89751f2",
+   "train_visit_id": "4d1c2a36984a89b8",
+   "unit_no": "50157ce56e7d46fe"
+  },
+  "rows": 658
+ },
+ "parsed_files": {
+  "columns": {
+   "entries": "bba31806b3bef876",
+   "messages": "bc758c0fe952262b",
+   "path": "614061d2a7c4430c",
+   "sha256": "9c4ebead11ec4f82",
+   "size_bytes": "447935c9ce50a77b"
+  },
+  "rows": 6
+ },
+ "parser_runs": {
+  "columns": {
+   "entries": "08e8b3245592a634",
+   "files_parsed": "e7f6c011776e8db7",
+   "files_skipped": "6b86b273ff34fce1",
+   "first_log_ts": "61ec30a3829a5487",
+   "last_log_ts": "02ff39bbc751051b",
+   "messages": "5f52e54c6a9c6f02"
+  },
+  "rows": 1
+ },
+ "source_messages": {
+  "columns": {
+   "event_ts": "02fd9d47c583a8c5",
+   "event_ts_raw": "b2aa1e87933b40b2",
+   "job_id": "c0db6ec95820a6fe",
+   "message_id": "3cbdcf3c7bd2d084",
+   "message_type": "2215ed03ed024404",
+   "move_id": "50848c641fbceec9",
+   "normalised": "f48d69e74c7f89d9",
+   "problem": "7043f757aff798b8",
+   "raw_xml": "4a7183e732200d3b",
+   "unit_no": "8b6b0fd580edf251"
+  },
+  "rows": 11357
+ },
+ "train_cars": {
+  "columns": {
+   "car_id": "2fbee28917fd5627",
+   "train_visit_id": "c9cc58e49eed18f7"
+  },
+  "rows": 42
+ },
+ "train_visits": {
+  "columns": {
+   "announced_ts": "0dff6c5e1dbb105f",
+   "arrival_basis": "f0215c01654ea7fb",
+   "arrival_ts": "50c95fffa1c19ad9",
+   "car_count": "7beabd4c29af8ee6",
+   "departure_basis": "39b8317fe5b55d8a",
+   "departure_ts": "5bb72d014f4ed104",
+   "discharge_count": "eb17a775feed255f",
+   "eta": "bece33f760c287b5",
+   "load_count": "065448fe43ffbc3e",
+   "placed_ts": "50c95fffa1c19ad9",
+   "planned_departure_ts": "a5749af749f4a613",
+   "restow_count": "9654c8f63b3c946b",
+   "service": "1958b2355dc4c9af",
+   "teu_discharged": "8c889599ea8d5e80",
+   "teu_loaded": "d2222837782bc577",
+   "track_id": "c8cd55197ae2feb7",
+   "train_visit_id": "28f04bafd11402df"
+  },
+  "rows": 3
+ },
+ "units": {
+  "columns": {
+   "direction": "361d9a165c85fde1",
+   "height_mm": "699cf72caa45916e",
+   "load_state": "a0de416dca3834b6",
+   "size_class": "f488e22e3c417f3e",
+   "size_type": "6678f00b0e817992",
+   "teu": "1506e12d2bf049f3",
+   "unit_no": "5e8b53d5b398a2bb",
+   "weight_kg": "19235bbcee472d04"
+  },
+  "rows": 631
+ }
+}

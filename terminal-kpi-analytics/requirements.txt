@@ -1,0 +1,8 @@
+dash>=3.0,<4
+plotly>=6.0,<7
+pandas>=2.2,<3
+numpy>=1.26
+duckdb>=1.1,<2
+lxml>=5.0
+pytz>=2024.1
+pytest>=8.0
